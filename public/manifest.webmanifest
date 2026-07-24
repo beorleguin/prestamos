@@ -1,0 +1,12 @@
+{
+  "name": "Mis Préstamos",
+  "short_name": "Préstamos",
+  "description": "Gestión de préstamos, clientes y cobranzas",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#079455",
+  "icons": [
+    {"src":"/icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
